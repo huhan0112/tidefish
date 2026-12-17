@@ -1,0 +1,15 @@
+# Build artifacts
+*.exe
+*.pdb
+*.obj
+bin/
+obj/
+
+# User / IDE files
+.vs/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+desktop.ini
